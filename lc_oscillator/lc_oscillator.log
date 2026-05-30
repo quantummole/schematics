@@ -1,0 +1,24 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\rkvai\Documents\schematics\circuit_schematics\lc_oscillator.net
+Start Time: Fri Feb  6 22:47:17 2026
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+C:\Users\rkvai\Documents\schematics\circuit_schematics\lc_oscillator.net(5): Limiting rise time to 0.01.
+
+V1 N001 0 PULSE(0 10 0 0 0 {T})
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\rkvai\Documents\schematics\circuit_schematics\lc_oscillator.net(5): Limiting fall time to 0.01.
+
+V1 N001 0 PULSE(0 10 0 0 0 {T})
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.OP point found by inspection.
+.step t=0.1
+.step t=1
+Total elapsed time: 0.171 seconds.
+
+Files loaded:
+C:\Users\rkvai\Documents\schematics\circuit_schematics\lc_oscillator.net
+
